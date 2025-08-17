@@ -1,0 +1,63 @@
+/*
+Course Code and Name: SYST 10199 Web Programming
+Course Section: 36219
+Instructor: Sonia Gupta
+Assignment Name and Number: TIC TAC TOE Game, 1
+Student Name: Stephen Brimer
+Student Number: 991014908
+
+Note: Comments are made above their respective code.
+*/
+
+/* Makes all default displays as block*/
+root { 
+    display: block;
+}
+
+/* Styles all text within the body tags to be aligned centered*/
+body {
+    text-align:center;
+}
+
+/* Styles all text within the p tags to be monospaced so that the width
+of the characters remains the same regardless of the character*/
+p {
+    font-family:monospace;
+}
+
+/* Allows the browser to control the amount of margin */
+table {
+  margin:auto;
+}
+
+/* Sets all cells to a default styling.*/
+td {
+    width:50px;
+    height:50px;
+    border: 1px solid black;
+    font-size:40px;
+    text-align:center;
+    font-family:arial, helvetica, sans-serif;
+}
+
+/* Styles all cells in the left column to have no left-sided border*/
+#cell00, #cell10, #cell20 {
+    border-left-style: none;
+}
+
+/* Styles all cells in the right column to have no right-sided border*/
+#cell02, #cell12, #cell22 {
+    border-right-style: none;
+}
+
+/* Styles all cells in the top row to have no top border*/
+#cell00, #cell01, #cell02 {
+    border-top-style: none;
+}
+
+/* Styles all cells in the bottom row to have no bottom border*/
+#cell20, #cell21, #cell22 {
+    border-bottom-style: none;
+}
+
+/* The only cell that is not altered by selectors is the center cell*/

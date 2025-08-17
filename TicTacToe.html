@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- 
+Course Code and Name: SYST 10199 Web Programming
+Course Section: 36219
+Instructor: Sonia Gupta
+Assignment Name and Number: TIC TAC TOE Game, 1
+Student Name: Stephen Brimer
+Student Number: 991014908
+
+Note: Comments are made above their respective code.
+-->
+<html>
+    <head>
+        <title>Tic Tac Toe</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="viewport" content="width=device-width" />
+        <link rel="stylesheet" href="newcss.css"/>
+        <script type="text/javascript" src="newjavascript.js"></script>
+    </head>
+    <body>
+        <h1>Tic Tac Toe!</h1>
+        <!-- Creates visual representation of the board game.
+        In each cell, the id selector will be used to style 
+        based on the location of the board. When the cell is clicked,
+        it call the place function and passes the values of the cells
+        row and column as arguments.-->
+        <table>
+            <tr>
+                <!--First row of the table -->
+                <td id="cell00" onclick="place(0,0);"></td>
+                <td id="cell01" onclick="place(0,1);"></td>
+                <td id="cell02" onclick="place(0,2);"></td>
+            </tr>
+            <tr>
+                <!-- Second row of the table-->
+                <td id="cell10" onclick="place(1,0);"></td>
+                <td id="cell11" onclick="place(1,1);"></td>
+                <td id="cell12" onclick="place(1,2);"></td>
+            </tr>
+            <tr>
+                <!-- Third row of the table-->
+                <td id="cell20" onclick="place(2,0);"></td>
+                <td id="cell21" onclick="place(2,1);"></td>
+                <td id="cell22" onclick="place(2,2);"></td>
+            </tr>
+        </table>
+        <p>
+            <!-- Displays which players turn it is. This works in concert 
+            with the place function and changes from X to O, or vice versa, 
+            as players take their turn. Once the board is empty this will
+            visually disappear-->
+            <span id="message">Player <span id="player">X</span> Go!</span> 
+            <!-- Creates a button labelled 'reset' and calls the reset function
+            when pressed which will clear the board of all markers and return 
+            all variables to their default settings.-->
+            <input type="button" value="reset game" onclick="reset();">
+        </p> 
+    </body>
+</html>
